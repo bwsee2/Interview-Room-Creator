@@ -3,7 +3,7 @@ def timeToNumber(time : str) -> int:
     clock, meridiem = time.split(" ")
     hour, min = clock.split(":")
     hour = int(hour)
-    min = int(hour)
+    min = int(min)
 
     if meridiem == "AM" and hour == 12:
         hour = 0
